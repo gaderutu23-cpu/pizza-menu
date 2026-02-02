@@ -60,9 +60,9 @@ function Menu() {
     <main className="menu">
       <h2>Our Menu</h2>
       <Pizza
-        name="Pizza Salamino"
+        name="Pizza Margherita"
         ingredients="Tomato, mozarella, and pepperoni"
-        photoName="pizzas/salamino.jpg"
+        photoName="pizzas/margherita.jpg"
         price="15"
       />
       <Pizza
@@ -70,7 +70,26 @@ function Menu() {
         ingredients="Tomato, mozarella, mushrooms, and onion"
         photoName="pizzas/funghi.jpg"
         price={12}
+        />
+         <Pizza
+        name="Pizza Salamino"
+        ingredients="Tomato, mozarella, and pepperoni"
+        photoName="pizzas/salamino.jpg"
+        price="65"
       />
+       <Pizza
+        name="Pizza prosciutto"
+        ingredients="Tomato, mozarella, ham,nd burrata cheese"
+        photoName="pizzas/prosciutto.jpg"
+        price="45"
+      />
+       <Pizza
+        name="Pizza Spinaci"
+        ingredients="Tomato, mozarella, spinach, and ricotta cheese"
+        photoName="pizzas/spinaci.jpg"
+        price="35"
+      />
+      
     </main>
   );
 }
